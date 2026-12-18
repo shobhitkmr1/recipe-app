@@ -26,3 +26,8 @@
   justify-content: space-around;
   flex-wrap: wrap;
 }
+.status-message{
+  text-align: center;
+  font-weight: 500;
+  padding: 12px;
+}
